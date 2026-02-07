@@ -150,7 +150,7 @@ def send_to_google_analytics(session):
     payload = {
         'client_id': client_id,
         'events': [{
-            'name': 'purchase',
+            'name': 'new_subscriber',
             'params': {
                 'transaction_id': session_id,
                 'value': amount_total,
